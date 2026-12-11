@@ -173,8 +173,8 @@ importers:
         specifier: ^4.0.0
         version: 4.0.0(electron@44.12.2(supports-color@7.2.0))
       '@neteasecloudmusicapienhanced/api':
-        specifier: ^4.42.0
-        version: 4.42.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+        specifier: file:vendor/api-enhanced
+        version: file:vendor/api-enhanced(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       axios:
         specifier: ^1.22.0
         version: 1.22.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
@@ -211,6 +211,9 @@ importers:
       ws:
         specifier: ^8.23.2
         version: 8.23.2
+    dependenciesMeta:
+      '@neteasecloudmusicapienhanced/api':
+        injected: true
     devDependencies:
       '@applemusic-like-lyrics/core':
         specifier: link:vendor/applemusic-like-lyrics/packages/core
@@ -1550,8 +1553,8 @@ packages:
     resolution: {integrity: sha512-VM6AVh5aYrUZtadC/ozmyx6lr1mE5RKqBXSrF6HkTrft9wFhHKD8hcKJ9v7QeA0H0QX5Og/7L21hILAICqFLww==}
     engines: {node: '>= 12.22.0'}
 
-  '@neteasecloudmusicapienhanced/api@4.42.0':
-    resolution: {integrity: sha512-ph2XiHgqvzCF0R00Umq63eOF6esvOtK8dL5WadKUTimHgq3Cy61lDv8V5KvzCRfs5Hih5JacgK+aFsT+H4BA7g==}
+  '@neteasecloudmusicapienhanced/api@file:vendor/api-enhanced':
+    resolution: {directory: vendor/api-enhanced, type: directory}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -4743,9 +4746,6 @@ packages:
   string_decoder@1.1.1:
     resolution: {integrity: sha512-n/ShnvDi6FHbbVfviro+WojiFzv+s8MPMHBczVePfUpDJLwoLT0ht1l4YwBCbi8pJAveEEdnkHyPyTP/mzRfwg==}
 
-  string_decoder@1.4.0:
-    resolution: {integrity: sha512-r8azg21Y67ckRmeG0hHol5CeDXMs4ZFkFT6eXMO39hX7khvJcopBcYTCeWZ0rQXkMoPh8lVdbjmsOMGL8krxRQ==}
-
   strip-ansi@6.0.1:
     resolution: {integrity: sha512-Y38VPSHcqkFrCpFnQ9vuSXmquuv5oXOKpGeT6aGrr3o3Gc9AlVa6JBfUSOCnbxGGZF+/0ooI7KrPuUSztUdU5A==}
     engines: {node: '>=8'}
@@ -6450,7 +6450,7 @@ snapshots:
       '@napi-rs/wasm-tools-win32-ia32-msvc': 1.1.2
       '@napi-rs/wasm-tools-win32-x64-msvc': 1.1.2
 
-  '@neteasecloudmusicapienhanced/api@4.42.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@neteasecloudmusicapienhanced/api@file:vendor/api-enhanced(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
       '@neteasecloudmusicapienhanced/unblockmusic-utils': 0.4.6(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       axios: 1.22.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
@@ -9419,7 +9419,7 @@ snapshots:
   readable-stream@3.6.2:
     dependencies:
       inherits: 2.0.4
-      string_decoder: 1.4.0
+      string_decoder: 1.1.1
       util-deprecate: 1.0.2
 
   readdirp@5.1.1: {}
@@ -9746,10 +9746,6 @@ snapshots:
   string_decoder@1.1.1:
     dependencies:
       safe-buffer: 5.1.2
-
-  string_decoder@1.4.0:
-    dependencies:
-      safe-buffer: 5.2.1
 
   strip-ansi@6.0.1:
     dependencies:

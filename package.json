@@ -42,7 +42,7 @@
   "dependencies": {
     "@electron-toolkit/preload": "^3.0.2",
     "@electron-toolkit/utils": "^4.0.0",
-    "@neteasecloudmusicapienhanced/api": "^4.42.0",
+    "@neteasecloudmusicapienhanced/api": "file:vendor/api-enhanced",
     "axios": "^1.22.0",
     "axios-retry": "^4.5.0",
     "better-sqlite3": "^13.2.0",
@@ -55,6 +55,11 @@
     "music-metadata": "^12.8.5",
     "p-limit": "^7.3.3",
     "ws": "^8.23.2"
+  },
+  "dependenciesMeta": {
+    "@neteasecloudmusicapienhanced/api": {
+      "injected": true
+    }
   },
   "devDependencies": {
     "@applemusic-like-lyrics/core": "link:vendor/applemusic-like-lyrics/packages/core",

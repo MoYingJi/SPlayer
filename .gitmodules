@@ -2,3 +2,6 @@
 	path = vendor/applemusic-like-lyrics
 	branch = dev-mo
 	url = https://github.com/MoYingJi/applemusic-like-lyrics.git
+[submodule "api-enhanced"]
+	path = vendor/api-enhanced
+	url = https://github.com/NeteaseCloudMusicApiEnhanced/api-enhanced.git

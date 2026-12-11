@@ -8,5 +8,6 @@ native/**/index.d.ts
 # tsconfig.json
 # tsconfig.*.json
 auto-eslint.mjs
+vendor/
 
 .github/workflows/
